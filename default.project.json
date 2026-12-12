@@ -1,0 +1,14 @@
+{
+  "name": "Compact4KTV",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "TVConfig": { "$path": "src/ReplicatedStorage/TVConfig.lua" }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "Compact4KTV": { "$path": "src/ServerScriptService/Compact4KTV.server.lua" }
+    }
+  }
+}
